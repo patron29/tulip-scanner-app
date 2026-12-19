@@ -1,5 +1,9 @@
 # 🌷 Tulip - Smart Product Scanner App
 
+> **Older half of Tulip.** This web app and its API now live together in
+> [patron29/tulip-scanner](https://github.com/patron29/tulip-scanner).
+> AI coding assistants start at [SKILLS.md](SKILLS.md).
+
 A React-based product scanner PWA: scan barcodes with the camera, compare prices across retailers, and find coupons.
 
 ![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)

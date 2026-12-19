@@ -31,3 +31,5 @@ yarn-error.log*
 # vite-plugin-pwa dev artifacts
 dev-dist
 .vercel
+__pycache__/
+.claude/settings.local.json
